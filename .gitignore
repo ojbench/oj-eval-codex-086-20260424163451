@@ -1,0 +1,16 @@
+# Build artifacts
+CMakeFiles/
+CMakeCache.txt
+Makefile
+cmake_install.cmake
+code
+
+# OS / editor
+*.swp
+*.DS_Store
+.vscode/
+.idea/
+
+# Python caches (for submit scripts)
+__pycache__/
+
